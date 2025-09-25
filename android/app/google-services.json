@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "873857053510",
+    "project_id": "waterdelivery-cac14",
+    "storage_bucket": "waterdelivery-cac14.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873857053510:android:5e320e1b9c3ae29ada2b47",
+        "android_client_info": {
+          "package_name": "com.app.waterdeliveryapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "873857053510-dsnqmjp15pl6tuoqa1h95qkgp70vtarm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.waterdeliveryapp",
+            "certificate_hash": "575d06da5d09258bf78fe3850de61f4a092d9284"
+          }
+        },
+        {
+          "client_id": "873857053510-phpuu7h8jek510ajmsquiei24tf6i665.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.waterdeliveryapp",
+            "certificate_hash": "49374d8c500249fee5562a80e92ad10cd827beb7"
+          }
+        },
+        {
+          "client_id": "873857053510-vr9662ot80hdvdpfpbg71q5a4m77k3ap.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlK0MAvZVK-r4nk-tDCYFEeD3MG3riWig"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "873857053510-vr9662ot80hdvdpfpbg71q5a4m77k3ap.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "873857053510-62i509and8m8dg57prlkie085ueg9im8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.app.waterdeliveryapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
